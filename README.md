@@ -1,8 +1,8 @@
 # Boutros Tawaifi
 
-**Senior full-stack engineer.** TypeScript, Node.js, React, Angular · real-time data systems · AI-native development.
+**Senior full-stack engineer.** I build live data systems with TypeScript, Node.js, React, and Go.
 
-Since 2021 I've been the sole engineer at Orbit Sports Data, building and running a live sports-data platform: analysts report match events in real time, and customers receive them as feeds over WebSocket, RabbitMQ and REST. That work is private; the repos below are what I can show.
+Since 2021, I’ve developed and operated Orbit Sports Data’s live coverage platform, from reporting apps to customer dashboards and live data feeds. Orbit’s code is private. The projects below are public.
 
 I care most about **correctness, maintainability, measurable performance, and taking projects all the way from idea to a usable release**.
 
@@ -50,13 +50,13 @@ Full-stack event logging and monitoring application with filtering, live updates
 
 ## Open-source contribution
 
-### [FreeSpace Open engine: headless, reproducible batch simulation](https://github.com/scp-fs2open/fs2open.github.com/pull/7897)
+### FreeSpace Open engine tooling (submitted upstream)
 Engine work on the FreeSpace Open C++ codebase that lets missions run unattended and repeatably, built to tune the AI and economy of my own RTS mod over hundreds of replayed matches:
-- a headless fixed-step simulation mode: no window or audio, a virtual mission clock, and a JSON result per run;
+- a [headless fixed-step simulation mode](https://github.com/scp-fs2open/fs2open.github.com/pull/7897): no window or audio, a virtual mission clock, and a JSON result per run;
 - seeded RNG across every random family the simulation uses, so equal seeds reproduce;
 - an On Ship Damage script hook;
 - afterburner cooldowns that follow the mission clock;
-- a parallel batch runner with unit tests.
+- a [parallel batch runner](https://github.com/scp-fs2open/fs2open.github.com/pull/7898) with unit tests.
 
 ## How I work
 
