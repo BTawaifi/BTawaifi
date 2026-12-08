@@ -4,7 +4,7 @@
 
 [Portfolio and CVs](https://btawaifi-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/boutros-tawaifi) · boutros.m.tawaifi@gmail.com
 
-I own Orbit Sports Data’s live football and basketball platform from architecture to production (at Orbit since 2021). Orbit publicly reports 50K+ matches across 70+ countries.
+I own Orbit Sports Data’s live football and basketball platform from architecture to production (at Orbit since 2021): 50K+ reported matches across 70+ countries.
 
 Customer feeds go out over REST, WebSocket and RabbitMQ, and a Go and Node.js pipeline records live market data.
 
