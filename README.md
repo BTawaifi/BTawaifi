@@ -6,7 +6,7 @@
 
 I own Orbit Sports Data’s live football and basketball platform from architecture to production (at Orbit since 2021): 50K+ reported matches across 70+ countries.
 
-Customer feeds go out over REST, WebSocket and RabbitMQ, and a Go and Node.js pipeline records live market data.
+React apps handle live reporting and match analytics. Customer feeds go out over REST, WebSocket and RabbitMQ, and a Go and Node.js pipeline records live market data.
 
 Orbit’s code is private. The projects below are public.
 
